@@ -46,8 +46,8 @@ This tool is intended for:
 ### Install with Poetry
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd scrapeforge
+git clone https://github.com/PriyanshSHada/scrapper.git
+cd scrapper
 
 # Install dependencies
 poetry install
@@ -59,8 +59,8 @@ poetry run playwright install
 ### Install with pip
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd scrapeforge
+git clone https://github.com/PriyanshSHada/scrapper.git
+cd scrapper
 
 # Install dependencies
 pip install -r requirements.txt
@@ -87,6 +87,14 @@ PREFIX=/opt/scrapeforge ./installers/linux/install.sh
 ```
 
 The desktop entry starts the GUI. CLI usage remains available as `scrapeforge`.
+
+To build a Debian package from the source checkout:
+
+```bash
+chmod +x installers/linux/build-deb.sh
+./installers/linux/build-deb.sh
+sudo apt install ./dist/linux/scrapeforge_0.1.0_amd64.deb
+```
 
 #### Windows
 

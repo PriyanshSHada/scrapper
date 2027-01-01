@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+
+build/
+dist/
+*.spec~
+
+data/
+evidence/
+exports/
+demo_exports/
+test_exports/
+test_evidence/
